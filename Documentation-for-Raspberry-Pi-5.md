@@ -1,17 +1,14 @@
-# Documentation for Raspberry Pi 5
-
-
 <p align="center">
     <img width="30%" src="https://github.com/HyperloopUPV-H8/software/wiki/logo.png">
 </p>
 
-# Index
-[[1. Specifications]]
+
+## 1. Specifications
 
 Raspberry Pi 5
 ElGato Cam  
 
-[[2. Raspberry Pi code]]
+## 2. Raspberry Pi code
 
 
 If you access the raspberry via ssh you will see the next code in the networking directory:
